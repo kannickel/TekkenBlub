@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Meine Fighting Game Datenbank</title>
+    <style>
+        body { background: #1a1a1a; color: white; font-family: sans-serif; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: left; }
+        th { background: #252525; }
+        video { border-radius: 4px; background: #000; }
+        .command { font-weight: bold; color: #ffcc00; }
+    </style>
+</head>
+<body>
+
+    <h1>Armor King - Move Liste</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Move / Video</th>
+                <th>Command</th>
+                <th>Startup</th>
+                <th>On Block</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <video src="assets/move1.webm" autoplay loop muted playsinline width="200"></video>
+                </td>
+                <td class="command">f, n, d, df+1</td>
+                <td>14</td>
+                <td>-10</td>
+            </tr>
+            </tbody>
+    </table>
+
+</body>
+</html>
